@@ -6,19 +6,19 @@
 class Vibeasset < Formula
   desc "Native CLI and MCP server for game-ready 3D assets and editable parametric 3D"
   homepage "https://vibeasset.dev"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://vibeasset.dev/downloads/cli/vibeasset-0.1.0-macos-aarch64.tar.gz"
-      sha256 "e3814fa7e9a0a6a894fee0f8eda6d1760f86d193c5956b5195e74914dc4f81f9"
+      url "https://vibeasset.dev/downloads/cli/vibeasset-0.1.1-macos-aarch64.tar.gz"
+      sha256 "893fd2fc849e9c23cbc068f9974585542b49fcd53d0686cde566192eb3c0d424"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://vibeasset.dev/downloads/cli/vibeasset-0.1.0-linux-x86_64.tar.gz"
-      sha256 "368af50da0ce71a85ef424cfc6ba18bacca0613bbd15eb31947f5762d206b5c1"
+      url "https://vibeasset.dev/downloads/cli/vibeasset-0.1.1-linux-x86_64.tar.gz"
+      sha256 "dd794eb6797535660054746d32205eccecccb9a4b7e300579a798b0830f94412"
     end
   end
 
