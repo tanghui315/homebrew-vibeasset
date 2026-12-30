@@ -1,17 +1,19 @@
-# Homebrew Tap for VibeAsset
+# Legacy Homebrew Tap Mirror for VibeAsset
 
-Official Homebrew tap for the [VibeAsset](https://vibeasset.dev) native CLI and built-in MCP server.
+> **Moved:** The official Homebrew tap has moved to [`vibeasset/homebrew-tap`](https://github.com/vibeasset/homebrew-tap).
+> Please install with:
+>
+> ```bash
+> brew install vibeasset/tap/vibeasset
+> ```
+>
+> This repository is retained solely as a compatibility mirror for existing users.
 
-## Install
+## Verify & Sign In
 
 ```bash
-brew install tanghui315/vibeasset/vibeasset
-```
-
-## Upgrade
-
-```bash
-brew update && brew upgrade vibeasset
+vibeasset --version
+vibeasset auth login
 ```
 
 ## Verified Targets
@@ -23,6 +25,7 @@ Each release archive is pinned by SHA-256 to match the official release manifest
 
 ## Links
 
+- Official Homebrew Tap: https://github.com/vibeasset/homebrew-tap
 - Downloads & checksums: https://vibeasset.dev/downloads/cli
 - Setup guide & MCP config: https://vibeasset.dev/guide
 - Web workbench: https://vibeasset.dev/console
